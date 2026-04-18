@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    --bg: #F0F4F8;
+    --card-bg: #FFFFFF;
+    --accent-blue: #3B82F6;
+    --accent-green: #10B981;
+    --accent-purple: #8B5CF6;
+    --text-dark: #1F2937;
+    --text-muted: #6B7280;
+    --border: #E5E7EB;
+  }
+
+  body {
+    @apply bg-[#F0F4F8] text-[#1F2937] font-sans antialiased;
+  }
+}
+
+.bento-card {
+  @apply bg-white border-2 border-[#E5E7EB] rounded-[20px] p-5 flex flex-col justify-between transition-all duration-300;
+}
+
+.card-title {
+  @apply text-[11px] uppercase tracking-[1px] text-[#6B7280] mb-3 font-bold;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+  border-color: #3B82F6 !important;
+}
+
+.btn-action {
+  @apply bg-[#1F2937] text-white border-none py-2.5 px-5 rounded-[10px] font-semibold cursor-pointer mt-3 hover:bg-slate-700 transition-colors;
+}
+
+.progress-pill {
+  @apply bg-[#3B82F6] text-white py-1.5 px-3 rounded-[20px] text-[12px] font-semibold inline-flex items-center;
+}
